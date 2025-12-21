@@ -8,6 +8,11 @@ URL:		https://code.google.com/p/ruijieclient/
 Source:		http://ruijieclient.googlecode.com/files/%{name}-%{version}.tar.bz2
 Source1:	ruijie.conf
 BuildRoot:	%{_tmppath}/%{name}-%{version}-%{release}-buildroot
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	libpcap-devel
 
 %description
